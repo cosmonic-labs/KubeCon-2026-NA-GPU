@@ -10,6 +10,8 @@ dev:
   wasi_webgpu: true
   # ONNX Runtime uses wasm exceptions, and both components use the async component model.
   wasm_proposals: [exception-handling, component-model-async]
+  # One host call during generation copies more than wasmtime's 128 MiB default.
+  hostcall_fuel: 256MiB
   volumes:
     - host_path: models
       guest_path: /models

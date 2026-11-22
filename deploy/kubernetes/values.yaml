@@ -58,3 +58,6 @@ runtime:
           memory: 1Gi
         limits:
           memory: 10Gi
+        # One sd-turbo host call during generation copies more than wasmtime's
+        # 128 MiB default.
+        hostcallFuel: "256MiB"
