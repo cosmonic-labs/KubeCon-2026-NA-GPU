@@ -18,7 +18,7 @@ wash wit fetch
 wash dev
 ```
 
-You need `wash`, `wac`, Rust (`rust-toolchain.toml` pins the nightly and its `wasm32-wasip3` target), and a GPU.
+You need `wash`, `wac`, Rust, and a GPU.
 
 To use another GGUF with a chat template, change `MODEL_FILE` in [`src/engine.rs`](src/engine.rs).
 

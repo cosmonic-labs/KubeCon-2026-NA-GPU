@@ -4,7 +4,7 @@ Generates images from text prompts with SD-Turbo. A Rust component runs the mode
 
 ## Run it
 
-You need [`wash`](https://wasmcloud.com/docs/installation), Rust and [`wac`](https://github.com/bytecodealliance/wac). `rust-toolchain.toml` pins the nightly and its `wasm32-wasip3` target, which rustup installs on the first build.
+You need [`wash`](https://wasmcloud.com/docs/installation), Rust and [`wac`](https://github.com/bytecodealliance/wac).
 
 ```bash
 cargo install wac-cli
